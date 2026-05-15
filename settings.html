@@ -1,0 +1,34 @@
+<div id="writing-assistant-settings">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b>Writing Assistant</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+
+            <label class="checkbox_label" for="wa-enabled">
+                <input id="wa-enabled" type="checkbox" />
+                <span>Enable Writing Assistant</span>
+            </label>
+
+            <hr class="sysHR" />
+
+            <div class="wa-setting-row">
+                <label for="wa-profile-select">Connection for improvements:</label>
+                <select id="wa-profile-select" class="text_pole">
+                    <option value="current">Current connection</option>
+                </select>
+                <small class="wa-hint">The AI connection used to improve your messages. Switching temporarily restores your original connection afterwards.</small>
+            </div>
+
+            <hr class="sysHR" />
+
+            <div class="wa-setting-row">
+                <label for="wa-prompt-textarea">Improvement instructions:</label>
+                <textarea id="wa-prompt-textarea" class="text_pole" rows="8" placeholder="Enter instructions for how to improve messages..."></textarea>
+                <input id="wa-reset-prompt" type="button" class="menu_button" value="Reset to default" />
+            </div>
+
+        </div>
+    </div>
+</div>
